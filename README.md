@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/lse-academic-cv-resume-template?ref=github)
 
-![LSE Academic CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c46-0ae7-741d-b082-ce0f378927e1/1797145809434.webp)
+![LSE Academic CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c46-0ae7-741d-b082-ce0f378927e1/1797148034077.webp)
 
 [Download the sample PDF](lse-academic-cv-resume-template.pdf)
 
