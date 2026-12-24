@@ -10,6 +10,14 @@
 
 A four-page academic CV for PhD graduates and early-career researchers. Covers education, teaching, research, publications, conference papers, seminars, editorial work, professional memberships and references in grey-barred sections.
 
+## Who this is for
+
+Students and graduates of LSE Academic (LSE) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+LSE Academic resume template, LSE Academic resume, LSE Academic CV, LSE resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
